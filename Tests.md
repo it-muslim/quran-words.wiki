@@ -24,3 +24,4 @@ test.zip and csv are standard reciter package, with reduced number of ayahs impo
     - use [test.zip](https://trello-attachments.s3.amazonaws.com/5a87468788f623e91a768e93/5c8571f6e4585b6e863002c3/f3a295f031f48bc299984512cc7cf6f7/test.zip) as Audio zip file
 
 3. Click on imported Reciter to view 10 Recitation fields
+4. Click on media link to get proper recitation file
